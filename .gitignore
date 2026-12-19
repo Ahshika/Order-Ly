@@ -2,6 +2,7 @@
 builds/
 signing/
 owner-tools/
+license-maker/
 *.lnk
 *.txt
 !**/CMakeLists.txt

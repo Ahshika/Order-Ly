@@ -55,7 +55,7 @@ Each branch is its own server with its own database. The main branch makes a lin
 | Folder | |
 |---|---|
 | `source/` | Flutter app (Windows + Android) and the local server (`lib/src/server`). Customer menu + database rules in `source/firebase/`. |
-| `license-maker/` | Owner tool that issues activation codes (needs the private signing key, not in this repo). |
+| `license-maker/` | Owner-only tool that issues activation codes. Kept on the owner's machine only: it is not in this repository, and neither is its private signing key. |
 | `docs/` | Screenshots. |
 
 ```
